@@ -7,12 +7,9 @@ For instructions on how to submit contributions, see `Contributions <https://com
 Installation
 ============
 
-* https://pip.pypa.io/en/stable/user_guide
-* https://pip.pypa.io/en/stable/reference/pip_install
-
-
 1. clone repo
-2. install from source (dependencies + dev tools)
+2. make an environment with ``conda``
+3. install from source with `pip`
 
 .. code-block:: bash
 
@@ -25,6 +22,11 @@ Writing code
 * https://www.python.org/dev/peps/pep-0008/
 * https://www.python.org/dev/peps/pep-0020/
 
+We try to follow the default Python style and formatting rules
+as closely as possible and use `flake8` for linting and `autopep8`
+for automatic formatting.
+Imports are sorted according to the settings in `setup.cfg`.
+We indent using (4) spaces. 
 
 Naming conventions
 ==================
