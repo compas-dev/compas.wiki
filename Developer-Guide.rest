@@ -45,6 +45,38 @@ Package structure
 Module structure
 ================
 
+In general, we use the `__all__` variable to explicitly declare a public module API.
+The `if __name__ is "__main__"` guard is used to test the examples declared in docstrings.
+We do three `from __future__` imports to provide compatibility with Python 2.7x.
+
+Class modules
+-------------
+We define one class per module.
+Two blank lines are inserted before and after the class definition.
+
+```python
+from __future__ import print_function
+from __future__ import absolute_import
+from __future__ import division
+
+__all__ = ['MyClass']
+
+
+class MyClass(object):
+
+    pass
+
+
+# ==============================================================================
+# Main
+# ==============================================================================
+
+if __name__ == "__main__":
+
+    import doctest
+    doctest.testmod(globs=globals())
+
+```
 
 Docstrings
 ==========
